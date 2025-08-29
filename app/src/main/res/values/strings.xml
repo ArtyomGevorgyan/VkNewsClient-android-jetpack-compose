@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VK News Client</string>
+    <string name="navigation_item_home">Home</string>
+    <string name="navigation_item_favourite">Favourite</string>
+    <string name="navigation_item_profile">Profile</string>
+    <string name="login">Login</string>
+    <string name="comments">Comments</string>
+</resources>
